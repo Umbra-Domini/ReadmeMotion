@@ -7,13 +7,7 @@ Ideas and bug reports make ReadmeMotion better for everyone.
 
 <br>
 
-<a href="https://github.com/Umbra-Domini/ReadmeMotion/issues/new">
-  <img src="https://img.shields.io/badge/Open%20an-Issue-38e1b0?style=for-the-badge&labelColor=0b1020" alt="Open an Issue">
-</a>
-&nbsp;
-<a href="https://readmemotion.netlify.app">
-  <img src="https://img.shields.io/badge/Visit-the%20site-7c8cff?style=for-the-badge&labelColor=0b1020" alt="Visit the site">
-</a>
+<a href="https://github.com/Umbra-Domini/ReadmeMotion/issues/new"><img src="https://img.shields.io/badge/-Open%20an%20Issue-0a7457?style=for-the-badge" alt="Open an Issue"></a>&nbsp;&nbsp;<a href="https://readmemotion.netlify.app"><img src="https://img.shields.io/badge/-Visit%20the%20site-4f5bd5?style=for-the-badge" alt="Visit the site"></a>
 
 </div>
 
