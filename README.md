@@ -1,6 +1,8 @@
 <div align="center">
 
-# ReadmeMotion
+<img src="assets/logo.svg" alt="ReadmeMotion" width="320">
+
+<br><br>
 
 **Animated sections for your GitHub README. Pick a design, add your info, download the SVG.**
 
@@ -23,60 +25,60 @@ Ten designs, all moving. Click through to the site to make your own.
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="examples/terminal.svg" alt="Terminal template" width="100%"><br>
+      <img src="readme-assets/terminal.svg" alt="Terminal template" width="100%"><br>
       <b>Terminal</b><br>
       A shell session that types out who you are.
     </td>
     <td width="50%" align="center">
-      <img src="examples/explorer.svg" alt="File Explorer template" width="100%"><br>
+      <img src="readme-assets/explorer.svg" alt="File Explorer template" width="100%"><br>
       <b>File Explorer</b><br>
       A file window where a pointer opens folders and shows your projects.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="examples/signature.svg" alt="Signature Header template" width="100%"><br>
+      <img src="readme-assets/signature.svg" alt="Signature Header template" width="100%"><br>
       <b>Signature Header</b><br>
       Your name and photo with an underline and corner brackets sliding in.
     </td>
     <td width="50%" align="center">
-      <img src="examples/typewriter.svg" alt="Typewriter Banner template" width="100%"><br>
+      <img src="readme-assets/typewriter.svg" alt="Typewriter Banner template" width="100%"><br>
       <b>Typewriter Banner</b><br>
       A short banner that types a phrase, deletes it and types the next one.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="examples/editorwindow.svg" alt="Code Editor template" width="100%"><br>
+      <img src="readme-assets/editorwindow.svg" alt="Code Editor template" width="100%"><br>
       <b>Code Editor</b><br>
       A code file about you that types itself out.
     </td>
     <td width="50%" align="center">
-      <img src="examples/orbit.svg" alt="Tech Orbit template" width="100%"><br>
+      <img src="readme-assets/orbit.svg" alt="Tech Orbit template" width="100%"><br>
       <b>Tech Orbit</b><br>
       Your name in the middle with tech chips circling around it.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="examples/timeline-log.svg" alt="Commit Timeline template" width="100%"><br>
+      <img src="readme-assets/timeline-log.svg" alt="Commit Timeline template" width="100%"><br>
       <b>Commit Timeline</b><br>
       Your story as a git style line, with dots that pop in one by one.
     </td>
     <td width="50%" align="center">
-      <img src="examples/waves.svg" alt="Wave Banner template" width="100%"><br>
+      <img src="readme-assets/waves.svg" alt="Wave Banner template" width="100%"><br>
       <b>Wave Banner</b><br>
       Soft layered waves drifting behind your title.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="examples/constellation.svg" alt="Constellation template" width="100%"><br>
+      <img src="readme-assets/constellation.svg" alt="Constellation template" width="100%"><br>
       <b>Constellation</b><br>
       A twinkling night sky with your name and a shooting star.
     </td>
     <td width="50%" align="center">
-      <img src="examples/carousel.svg" alt="Project Carousel template" width="100%"><br>
+      <img src="readme-assets/carousel.svg" alt="Project Carousel template" width="100%"><br>
       <b>Project Carousel</b><br>
       Project cards that slide across one at a time.
     </td>
