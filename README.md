@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="ReadmeMotion" width="320">
+<p><img src="assets/logo.svg" alt="ReadmeMotion" width="320"></p>
 
 <br>
 
@@ -8,9 +8,9 @@
 
 <br>
 
-<a href="https://readmemotion.netlify.app"><img src="https://img.shields.io/badge/-Open%20ReadmeMotion-0a7457?style=for-the-badge" alt="Open ReadmeMotion"></a>
+<a href="https://readmemotion.netlify.app"><img src="assets/open-button.svg" alt="Open ReadmeMotion" width="240"></a>
 
-<br><br>
+<br>
 
 <p>Free, no account, and everything stays in your browser.</p>
 
