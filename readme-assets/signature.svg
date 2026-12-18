@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="signature-title">
+<title id="signature-title">Your Name, signature header</title>
+<style>.signature-sans{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+.signature-mono{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}
+.signature-ul{transform-box:fill-box;transform-origin:center}
+@keyframes signature-b1f{0%{opacity:0;animation-timing-function:linear}23.0769%{opacity:0;animation-timing-function:linear}32.3077%{opacity:1;animation-timing-function:linear}100%{opacity:1}}
+.signature-b1f{animation:signature-b1f 2.6s linear 0s 1 both}
+@keyframes signature-b1{0%{stroke-dashoffset:-1497.558;animation-timing-function:linear}23.0769%{stroke-dashoffset:-1497.558;animation-timing-function:cubic-bezier(0.4,0,0.2,1)}53.8462%{stroke-dashoffset:-1840.836;animation-timing-function:linear}100%{stroke-dashoffset:-1840.836}}
+.signature-b1{animation:signature-b1 2.6s linear 0s 1 both}
+@keyframes signature-b2f{0%{opacity:0;animation-timing-function:linear}26.9231%{opacity:0;animation-timing-function:linear}35%{opacity:1;animation-timing-function:linear}100%{opacity:1}}
+.signature-b2f{animation:signature-b2f 2.6s linear 0s 1 both}
+@keyframes signature-b2{0%{stroke-dashoffset:-559;animation-timing-function:linear}26.9231%{stroke-dashoffset:-559;animation-timing-function:cubic-bezier(0.4,0,0.2,1)}53.8462%{stroke-dashoffset:-902.279;animation-timing-function:linear}100%{stroke-dashoffset:-902.279}}
+.signature-b2{animation:signature-b2 2.6s linear 0s 1 both}
+@keyframes signature-ring{0%{stroke-dashoffset:0;animation-timing-function:linear}23.0769%{stroke-dashoffset:0;animation-timing-function:ease-in}53.8462%{stroke-dashoffset:-100;animation-timing-function:linear}100%{stroke-dashoffset:-100}}
+.signature-ring{animation:signature-ring 2.6s linear 0s 1 both}
+@keyframes signature-ringf{0%{opacity:1;animation-timing-function:linear}52.3077%{opacity:1;animation-timing-function:linear}53.8462%{opacity:0;animation-timing-function:linear}100%{opacity:0}}
+.signature-ringf{animation:signature-ringf 2.6s linear 0s 1 both}
+@keyframes signature-ul{0%{transform:scaleX(6.818);animation-timing-function:linear}23.0769%{transform:scaleX(6.818);animation-timing-function:cubic-bezier(0.4,0,0.2,1)}53.8462%{transform:scaleX(1);animation-timing-function:linear}100%{transform:scaleX(1)}}
+.signature-ul{animation:signature-ul 2.6s linear 0s 1 both}
+@keyframes signature-name{0%{opacity:0.35;animation-timing-function:linear}63.4615%{opacity:0.35;animation-timing-function:ease}78.8462%{opacity:1;animation-timing-function:linear}100%{opacity:1}}
+.signature-name{animation:signature-name 2.6s linear 0s 1 both}
+@keyframes signature-glow{0%{opacity:0;animation-timing-function:linear}65.3846%{opacity:0;animation-timing-function:ease-out}75.7692%{opacity:0.7;animation-timing-function:ease-out}100%{opacity:0}}
+.signature-glow{animation:signature-glow 2.6s linear 0s 1 both}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}</style>
+<defs><filter id="signature-blur" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+<g class="signature-sans"><rect x="0" y="0" width="900" height="420" rx="12" fill="#0b1020"/><rect x="0.5" y="0.5" width="899" height="419" rx="12" fill="none" stroke="#333847" stroke-width="1"/><g class="signature-b1f"><path class="signature-b1" d="M161 36h578a11 11 0 0 1 11 11v326a11 11 0 0 1 -11 11h-578a11 11 0 0 1 -11 -11v-326a11 11 0 0 1 11 -11" fill="none" stroke="#e8ecf6" stroke-width="2" stroke-linecap="round" stroke-dasharray="55.279 1821.836" stroke-dashoffset="-1840.836"/></g><g class="signature-b2f"><path class="signature-b2" d="M161 36h578a11 11 0 0 1 11 11v326a11 11 0 0 1 -11 11h-578a11 11 0 0 1 -11 -11v-326a11 11 0 0 1 11 -11" fill="none" stroke="#e8ecf6" stroke-width="2" stroke-linecap="round" stroke-dasharray="55.279 1821.836" stroke-dashoffset="-902.279"/></g><circle cx="450" cy="103" r="48" fill="#131a2e" stroke="#333847" stroke-width="1"/><text x="450" y="116.3" font-size="38" fill="#d2d6e1" text-anchor="middle" font-weight="700">YN</text><g fill="none" stroke="#c5c9d4" stroke-width="2" opacity="0.9"><g class="signature-ringf" opacity="0"><path class="signature-ring" pathLength="100" stroke-dasharray="100 100" d="M450 50a53 53 0 0 0 0 106"/><path class="signature-ring" pathLength="100" stroke-dasharray="100 100" d="M450 50a53 53 0 0 1 0 106"/></g></g><g class="signature-glow" opacity="0"><text x="450" y="214" font-size="48" fill="#e8ecf6" text-anchor="middle" font-weight="700" filter="url(#signature-blur)">Your Name</text></g><text x="450" y="214" font-size="48" fill="#d2d6e1" text-anchor="middle" class="signature-name" font-weight="700">Your Name</text><rect class="signature-ul" x="430" y="232" width="40" height="2" fill="#8b95b3"/><text x="450" y="268" font-size="18" fill="#8b95b3" text-anchor="middle">Your Real Name</text><text x="450" y="316" font-size="16" fill="#8b95b3" text-anchor="middle">I build minimal websites, helpful tools and small automations for a</text><text x="450" y="340" font-size="16" fill="#8b95b3" text-anchor="middle">smoother web.</text></g>
+</svg>
