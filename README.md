@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://readmemotion.netlify.app"><img src="assets/open-btton.svg" alt="Open ReadmeMotion" width="240"></a>
+<a href="https://readmemotion.netlify.app"><img src="assets/open-button.svg" alt="Open ReadmeMotion" width="240"></a>
 
 <br>
 
