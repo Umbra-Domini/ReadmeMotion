@@ -2,17 +2,11 @@
 
 <img src="assets/logo.svg" alt="ReadmeMotion" width="320">
 
-<br><br>
-
-**Animated sections for your GitHub README. Pick a design, add your info, download the SVG.**
-
-<br>
+<p><b>Animated sections for your GitHub README. Pick a design, add your info, download the SVG.</b></p>
 
 <a href="https://readmemotion.netlify.app"><img src="https://img.shields.io/badge/-Open%20ReadmeMotion-0a7457?style=for-the-badge" alt="Open ReadmeMotion"></a>
 
-<br><br>
-
-Free, no account, and everything stays in your browser.
+<p>Free, no account, and everything stays in your browser.</p>
 
 </div>
 
